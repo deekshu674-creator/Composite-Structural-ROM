@@ -1,0 +1,43 @@
+cff-version: 1.2.0
+message: "If you use this software in academic research, engineering analysis, publications or derivative computational studies, please acknowledge the original software and cite the appropriate version."
+title: "Composite-Structural-ROM: CLT/FSDT Laminate Mechanics, Coupled Bend-Twist FEM, Snapshot POD, and Craig-Bampton CMS"
+type: software
+authors:
+  - family-names: "Deekshit"
+    given-names: "M Sai"
+    email: "deekshu674@gmail.com"
+    affiliation: "Department of Aeronautical Engineering, MVJ College of Engineering, Bengaluru, India"
+    orcid: "https://orcid.org/0009-0009-6354-6872"
+repository-code: "https://github.com/m-sai-deekshit/Composite-Structural-ROM"
+url: "https://github.com/m-sai-deekshit/Composite-Structural-ROM"
+abstract: >-
+  An open-source computational structural mechanics and reduced-order modeling
+  package for orthotropic and anisotropic composite aerospace structures.
+  Implements Classical Laminate Theory (CLT) and First-Order Shear Deformation
+  Theory (FSDT) constitutive modeling, Tsai-Wu failure evaluation, coupled
+  bending-torsion finite elements with D16 anisotropy, Newmark-beta transient
+  dynamics, Snapshot POD-Galerkin ROMs, Craig-Bampton CMS, and Modal Assurance
+  Criterion (MAC) correlation analysis.
+keywords:
+  - "composite structures"
+  - "reduced-order modeling"
+  - "proper orthogonal decomposition"
+  - "Craig-Bampton CMS"
+  - "finite element method"
+  - "bend-twist coupling"
+license: MIT
+version: "1.0.0"
+date-released: "2026-12-14"
+preferred-citation:
+  type: software
+  authors:
+    - family-names: "Deekshit"
+      given-names: "M Sai"
+      email: "deekshu674@gmail.com"
+      affiliation: "Department of Aeronautical Engineering, MVJ College of Engineering, Bengaluru, India"
+      orcid: "https://orcid.org/0009-0009-6354-6872"
+  title: "Composite-Structural-ROM: CLT/FSDT Laminate Mechanics, Coupled Bend-Twist FEM, Snapshot POD, and Craig-Bampton CMS"
+  version: "1.0.0"
+  year: 2026
+  url: "https://github.com/m-sai-deekshit/Composite-Structural-ROM"
+  license: MIT

@@ -1,0 +1,24 @@
+{
+  "title": "Composite-Structural-ROM: CLT/FSDT Laminate Mechanics, Coupled Bend-Twist FEM, Snapshot POD, and Craig-Bampton CMS",
+  "upload_type": "software",
+  "version": "1.0.0",
+  "publication_date": "2026-12-14",
+  "license": "MIT",
+  "description": "CLT/FSDT composite laminate constitutive mechanics, coupled bending-torsion finite elements, Newmark-beta transient integration, Snapshot POD-Galerkin ROMs, Craig-Bampton CMS, and MAC analysis.",
+  "creators": [
+    {
+      "name": "Deekshit, M Sai",
+      "affiliation": "Department of Aeronautical Engineering, MVJ College of Engineering, Bengaluru, India",
+      "orcid": "0009-0009-6354-6872"
+    }
+  ],
+  "keywords": ["composite structures", "reduced-order modeling", "POD", "Craig-Bampton", "FEM", "aerospace structures"],
+  "related_identifiers": [
+    {
+      "scheme": "url",
+      "identifier": "https://github.com/m-sai-deekshit/Composite-Structural-ROM",
+      "relation": "isSupplementTo",
+      "resource_type": "software"
+    }
+  ]
+}
