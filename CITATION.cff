@@ -8,8 +8,8 @@ authors:
     email: "deekshu674@gmail.com"
     affiliation: "Department of Aeronautical Engineering, MVJ College of Engineering, Bengaluru, India"
     orcid: "https://orcid.org/0009-0009-6354-6872"
-repository-code: "https://github.com/m-sai-deekshit/Composite-Structural-ROM"
-url: "https://github.com/m-sai-deekshit/Composite-Structural-ROM"
+repository-code: "https://github.com/deekshu674-creator/Composite-Structural-ROM"
+url: "https://github.com/deekshu674-creator/Composite-Structural-ROM"
 abstract: >-
   An open-source computational structural mechanics and reduced-order modeling
   package for orthotropic and anisotropic composite aerospace structures.
@@ -39,5 +39,5 @@ preferred-citation:
   title: "Composite-Structural-ROM: CLT/FSDT Laminate Mechanics, Coupled Bend-Twist FEM, Snapshot POD, and Craig-Bampton CMS"
   version: "1.0.0"
   year: 2026
-  url: "https://github.com/m-sai-deekshit/Composite-Structural-ROM"
+  url: "https://github.com/deekshu674-creator/Composite-Structural-ROM"
   license: MIT

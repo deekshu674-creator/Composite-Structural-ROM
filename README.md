@@ -22,7 +22,7 @@ Generated directly by `python examples/run_composite_rom_benchmark.py` for an an
 ## Installation & Quick Start
 
 ```bash
-git clone https://github.com/m-sai-deekshit/Composite-Structural-ROM.git
+git clone https://github.com/deekshu674-creator/Composite-Structural-ROM.git
 cd Composite-Structural-ROM
 pip install -e ".[dev]"
 
@@ -48,7 +48,7 @@ python examples/run_composite_rom_benchmark.py
 If you use this software in academic research, engineering analysis, publications or derivative computational studies, please acknowledge the original software and cite the appropriate version.
 
 - **APA Citation:**  
-  Deekshit, M. S. (2026). *Composite-Structural-ROM: CLT/FSDT Laminate Mechanics, Coupled Bend-Twist FEM, Snapshot POD, and Craig-Bampton CMS* (Version 1.0.0) [Computer software]. GitHub. https://github.com/m-sai-deekshit/Composite-Structural-ROM (ORCID: https://orcid.org/0009-0009-6354-6872)
+  Deekshit, M. S. (2026). *Composite-Structural-ROM: CLT/FSDT Laminate Mechanics, Coupled Bend-Twist FEM, Snapshot POD, and Craig-Bampton CMS* (Version 1.0.0) [Computer software]. GitHub. https://github.com/deekshu674-creator/Composite-Structural-ROM (ORCID: https://orcid.org/0009-0009-6354-6872)
 
 - **BibTeX:**
 ```bibtex
@@ -57,7 +57,7 @@ If you use this software in academic research, engineering analysis, publication
   title   = {{Composite-Structural-ROM}: {CLT/FSDT} Laminate Mechanics, Coupled Bend--Twist {FEM}, Snapshot {POD}, and {Craig--Bampton} {CMS}},
   year    = {2026},
   version = {1.0.0},
-  url     = {https://github.com/m-sai-deekshit/Composite-Structural-ROM},
+  url     = {https://github.com/deekshu674-creator/Composite-Structural-ROM},
   orcid   = {https://orcid.org/0009-0009-6354-6872},
   license = {MIT}
 }
