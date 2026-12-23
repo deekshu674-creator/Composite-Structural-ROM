@@ -5,6 +5,7 @@
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
 [![Python 3.10+](https://img.shields.io/badge/Python-3.10%2B-3776AB.svg)](pyproject.toml)
 [![ORCID](https://img.shields.io/badge/ORCID-0009--0009--6354--6872-A6CE39.svg)](https://orcid.org/0009-0009-6354-6872)
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25559818.svg)](https://doi.org/10.5281/zenodo.25559818)
 
 A computational structural dynamics and reduced-order modeling (ROM) suite for orthotropic and anisotropic aerospace composite laminates (`AS4/3501-6`, `IM7/8552`, `T300/5208`, `AL-7075-T6`). Combines Classical Laminate Theory (CLT) and First-Order Shear Deformation Theory (FSDT) constitutive modeling, Tsai–Wu failure checks, coupled bending–torsion composite FEM with $D_{16}$ anisotropy, Newmark-$\beta$ transient integration, Snapshot POD-Galerkin ROMs, Craig–Bampton CMS, and Modal Assurance Criterion (MAC) correlation.
 
